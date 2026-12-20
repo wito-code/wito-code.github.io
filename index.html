@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting to Spirits…</title>
+  <script>
+    // Forward all query parameters (?code=...) and hash fragments (#access_token=...) to /spirits/
+    window.location.replace(
+      "https://wito-code.github.io/spirits/" + window.location.search + window.location.hash
+    );
+  </script>
+  <noscript>
+    <meta http-equiv="refresh" content="0; url=https://wito-code.github.io/spirits/">
+  </noscript>
+</head>
+<body>
+  <p>Redirecting to <a href="https://wito-code.github.io/spirits/">Spirits</a>…</p>
+</body>
+</html>
